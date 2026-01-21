@@ -1,0 +1,108 @@
+/* Basic body styling */
+body {
+  font-family: Arial, sans-serif;
+  padding: 30px;
+  background: linear-gradient(to right, #6a11cb, #2575fc); /* deep purple → blue gradient */
+  min-height: 100vh;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centers horizontally */
+}
+
+/* Title and inputs */
+h2, h3 {
+  text-align: center;
+  color: #fff;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+/* Container for input and textarea */
+.input-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center the inputs */
+  margin-bottom: 20px;
+}
+
+input, textarea {
+  width: 300px;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  font-size: 14px;
+}
+
+/* Add Note Button */
+button {
+  padding: 10px 20px;
+  margin-top: 5px;
+  border-radius: 10px;
+  border: none;
+  background: #ff6b6b; /* pink-red button */
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #fcd34d; /* yellow button on hover */
+  color: #333;
+  transform: scale(1.05);
+}
+
+/* Notes container */
+#notes {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+/* Single note card */
+#notes div {
+  background: #fff;
+  padding: 15px;
+  width: 250px;
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+  position: relative;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#notes div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.4);
+}
+
+#notes h4 {
+  margin: 0 0 10px 0;
+  color: #6a11cb; /* purple title */
+  font-weight: bold;
+}
+
+#notes p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Delete button on note card */
+#notes button {
+  background: #ff4757; /* red delete */
+  font-size: 12px;
+  padding: 5px 10px;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+#notes button:hover {
+  background: #ffa69e; /* soft pink on hover */
+  color: #333;
+}
